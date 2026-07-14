@@ -1,3 +1,5 @@
+import Header from "./Header";
+
 export default function DashboardShell({
   children,
 }: {
@@ -6,9 +8,7 @@ export default function DashboardShell({
   return (
     <div className="flex h-screen flex-col">
       {/* Header */}
-      <header className="h-16 border-b flex items-center px-4">
-        Header
-      </header>
+   <Header />
 
       {/* Main Section */}
       <div className="flex flex-1 overflow-hidden">
